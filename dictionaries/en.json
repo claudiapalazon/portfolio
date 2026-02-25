@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "menu": "Menu",
+    "close": "Close",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Portfolio — {year}",
+    "explore": "Explore"
+  },
+  "about": {
+    "label": "01 — About",
+    "title": "About Me",
+    "bio1": "Frontend Developer with over 4 years of experience and a solid background in UX/UI Design. Specialised in the JavaScript ecosystem —React, TypeScript— building scalable, user-centred web applications.",
+    "bio2": "My background in design allows me to bridge the gap between design and development teams, ensuring visual fidelity and an optimal user experience. I currently leverage AI to enhance my workflow and improve code quality.",
+    "downloadCv": "Download CV",
+    "experienceTitle": "Experience",
+    "experiences": [
+      { "year": "2025 — Present", "role": "Frontend Developer", "company": "BBVA Technology" },
+      { "year": "2021 — 2025", "role": "Web Developer", "company": "Harbiz" },
+      { "year": "2017 — 2019", "role": "UX/UI Designer", "company": "MyPlazze" }
+    ]
+  },
+  "projects": {
+    "label": "02 — Projects"
+  },
+  "contact": {
+    "label": "03 — Contact",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "messagePlaceholder": "Tell me about your project",
+    "send": "Send Message",
+    "sending": "Sending…",
+    "success": "Message sent. I'll get back to you soon.",
+    "error": "Could not send. Please try again later.",
+    "heading": "Let's work together",
+    "description": "I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hello, feel free to reach out."
+  },
+  "footer": {
+    "copyright": "© {year} Claudia Palazón"
+  },
+  "project": {
+    "demo": "View demo",
+    "code": "View code",
+    "back": "Back",
+    "source": "Source"
+  },
+  "languageBar": {
+    "title": "Languages"
+  }
+}

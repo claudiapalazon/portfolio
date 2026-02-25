@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio — Claudia Palazón
 
-## Getting Started
+Portfolio personal como desarrolladora frontend. Incluye secciones de presentación, sobre mí, proyectos (desde GitHub) y formulario de contacto, con soporte bilingüe (EN/ES).
 
-First, run the development server:
+## Stack
+
+- **Next.js 16** (App Router), **React 19**, **TypeScript**
+- **Tailwind CSS 4**, **Shadcn UI** / **Radix UI**
+- **Framer Motion** para animaciones
+- **Resend** para el envío de emails del formulario de contacto
+- **i18n**: rutas por locale (`/en`, `/es`) y redirección por `Accept-Language` en la raíz
+
+## Cómo ejecutar el proyecto
+
+```bash
+git clone https://github.com/claudiapalazon/portfolio.git
+cd portfolio
+npm install
+```
+
+Copia las variables de entorno y rellena los valores:
+
+```bash
+cp .env.example .env.local
+```
+
+Variables de entorno:
+
+- **Proyectos (GitHub)**: `GITHUB_TOKEN` — token de GitHub con permiso `public_repo` para listar repos y lenguajes. Sin él la sección de proyectos puede fallar o tener límites de rate.
+- **Formulario de contacto** (opcional): `RESEND_API_KEY`, `CONTACT_EMAIL` y opcionalmente `CONTACT_FROM_EMAIL` (p. ej. `"Portfolio <onboarding@resend.dev>"`).
+
+Luego:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000). La raíz redirige al locale preferido del navegador (`/en` o `/es`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Scripts disponibles:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Comando   | Uso                    |
+|----------|------------------------|
+| `npm run dev`   | Desarrollo (hot reload) |
+| `npm run build` | Build de producción    |
+| `npm run start` | Servir build            |
+| `npm run lint`  | Linter                  |
 
-## Learn More
+## Cómo desarrollo este proyecto
 
-To learn more about Next.js, take a look at the following resources:
+Convenciones y decisiones que uso aquí (y en general en frontend):
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **TypeScript** en todo el código; interfaces para props y datos.
+- **Next.js App Router**: páginas en `app/[locale]/`, Server Components por defecto y `"use client"` solo donde hace falta (hooks, eventos, contexto).
+- **Nombres de archivos**: `kebab-case` para componentes y directorios (p. ej. `contact-section.tsx`, `hero-section.tsx`).
+- **Componentes**: funcionales, export por defecto o nombrado según uso; composición sobre herencia.
+- **Estilos**: Tailwind + componentes de Shadcn/Radix; diseño responsive y mobile-first.
+- **Estado**: mínimo `useState`/`useEffect`; para estado en URL uso `nuqs` cuando aplica.
+- **Rendimiento**: Server Components para datos y listados; lazy/dynamic para lo no crítico; imágenes con `next/image` y tamaños definidos.
+- **Accesibilidad**: semántica correcta, labels en formularios, `aria-label` donde aporte.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Estructura relevante del repo:
 
-## Deploy on Vercel
+```
+app/
+  [locale]/           # Rutas por idioma (en, es)
+    page.tsx          # Home
+    layout.tsx        # Layout con fuentes y Providers
+    projects/[name]/  # Detalle de proyecto
+  api/contact/        # API del formulario de contacto
+components/           # Componentes en kebab-case
+  ui/                 # Primitivas (action-button, toast, tooltip, etc.)
+dictionaries/         # Traducciones (en.json, es.json)
+lib/                  # i18n, GitHub API, utils
+hooks/                # Hooks reutilizables (use-toast, etc.)
+proxy.ts             # Redirección de / a /en o /es según idioma (Next.js 16)
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Licencia
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Proyecto privado. Si quieres reutilizar ideas o fragmentos de código, puedes hacerlo con atribución.

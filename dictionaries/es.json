@@ -1,0 +1,56 @@
+{
+  "navigation": {
+    "menu": "Menú",
+    "close": "Cerrar",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "badge": "Portfolio — {year}",
+    "explore": "Explorar"
+  },
+  "about": {
+    "label": "01 — Sobre mí",
+    "title": "Sobre mí",
+    "bio1": "Desarrolladora FrontEnd con más de 4 años de experiencia y un sólido background en Diseño UX/UI. Especializada en el ecosistema JavaScript —React, TypeScript— para la creación de aplicaciones web escalables y centradas en el usuario.",
+    "bio2": "Mi trayectoria como diseñadora me permite tender puentes entre equipos de diseño y desarrollo, asegurando fidelidad visual y una experiencia de usuario óptima. Actualmente potencio mi flujo de trabajo mediante IA para optimizar la calidad del código.",
+    "downloadCv": "Descargar CV",
+    "experienceTitle": "Experiencia",
+    "experiences": [
+      { "year": "2025 — Actualidad", "role": "Frontend Developer", "company": "BBVA Technology" },
+      { "year": "2021 — 2025", "role": "Web Developer", "company": "Harbiz" },
+      { "year": "2017 — 2019", "role": "UX/UI Designer", "company": "MyPlazze" }
+    ]
+  },
+  "projects": {
+    "label": "02 — Proyectos"
+  },
+  "contact": {
+    "label": "03 — Contacto",
+    "nameLabel": "Nombre",
+    "emailLabel": "Email",
+    "messageLabel": "Mensaje",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@email.com",
+    "messagePlaceholder": "Cuéntame sobre tu proyecto",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "Mensaje enviado. Te responderé pronto.",
+    "error": "No se pudo enviar. Inténtalo de nuevo más tarde.",
+    "heading": "Trabajemos junt@s",
+    "description": "Siempre estoy interesada en escuchar sobre nuevos proyectos y oportunidades. Si tienes alguna pregunta o simplemente quieres saludar, no dudes en contactarme."
+  },
+  "footer": {
+    "copyright": "© {year} Claudia Palazón"
+  },
+  "project": {
+    "demo": "Ver demo",
+    "code": "Ver código",
+    "back": "Volver",
+    "source": "Código fuente"
+  },
+  "languageBar": {
+    "title": "Lenguajes"
+  }
+}
