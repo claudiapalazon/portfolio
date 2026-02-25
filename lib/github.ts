@@ -14,6 +14,7 @@ const FEATURED_REPOS = [
   "weather-app",
   "dashboard-layout-react",
   "mobile-app-layout",
+  "interactive-cv"
 ] as const;
 
 async function fetchOgImages(names: string[]): Promise<Record<string, string>> {
